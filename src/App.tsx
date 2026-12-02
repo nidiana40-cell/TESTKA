@@ -1,7 +1,7 @@
 /**
  * Aplikasi Website Tes Sumatif
- * SEKOLAH DASAR - JEMBRANA - KELAS VI
- * Mata Pelajaran: MATEMATIKA (TKA)
+ * SD Negeri 1 Yehkuning - Jembrana - KELAS IV
+ * Mata Pelajaran: IPAS (SAS)
  */
 
 import React, { useState, useEffect } from 'react';
@@ -15,7 +15,8 @@ import { Stage3Result } from './components/Stage3Result';
 import { Stage4TeacherPanel } from './components/Stage4TeacherPanel';
 import { TeacherAuthModal } from './components/TeacherAuthModal';
 
-const STORAGE_QUESTIONS_KEY = 'sd3_loloan_timur_questions_v2';
+const STORAGE_QUESTIONS_KEY = 'sd1_yehkuning_ipas_questions_v3';
+const LEGACY_QUESTIONS_KEY = 'sd3_loloan_timur_questions_v2';
 const STORAGE_ALLOW_REVIEW_KEY = 'sd3_loloan_timur_allow_review';
 const STORAGE_STRICT_SECURITY_KEY = 'sd3_strict_exam_mode';
 
@@ -33,10 +34,13 @@ export default function App() {
   // Bank Soal (dimuat dari default & sinkron dengan localStorage jika diedit guru)
   const [questions, setQuestions] = useState<Question[]>(() => {
     try {
+      if (localStorage.getItem(LEGACY_QUESTIONS_KEY) !== null) {
+        localStorage.removeItem(LEGACY_QUESTIONS_KEY);
+      }
       const saved = localStorage.getItem(STORAGE_QUESTIONS_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        // Pastikan jumlah dan struktur sesuai dengan distribusi soal terbaru (30 soal: 18 PG, 3 PGK, 9 PGK Kategori)
+        // Pastikan jumlah dan struktur sesuai dengan distribusi soal terbaru (30 soal IPAS)
         if (Array.isArray(parsed) && parsed.length === INITIAL_QUESTIONS.length) {
           return parsed;
         }
@@ -181,6 +185,7 @@ export default function App() {
             onStartExam={handleStartExam}
             initialIdentity={studentIdentity || undefined}
             strictSecurityMode={strictSecurityMode}
+            questions={questions}
           />
         )}
 

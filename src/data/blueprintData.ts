@@ -1,8 +1,8 @@
 import { Question, QuestionBlueprint, CognitiveLevel, Difficulty } from '../types';
 
 /**
- * Data Acuan Matriks Kisi-Kisi Penulisan Soal Tes Sumatif
- * Kurikulum Merdeka - Fase C (Kelas VI) Mata Pelajaran Matematika
+ * Data Acuan Matriks Kisi-Kisi Penulisan Soal Asesmen Sumatif Akhir Semester (SAS)
+ * Kurikulum Merdeka - Fase B (Kelas IV) Mata Pelajaran IPAS
  */
 
 export interface BlueprintDefinition {
@@ -13,275 +13,275 @@ export interface BlueprintDefinition {
   bobotSkor: number;
 }
 
-// Peta acuan default 30 butir soal Kurikulum Merdeka
+// Peta acuan 30 butir soal IPAS Kelas IV sesuai Kisi-Kisi PDF
 export const DEFAULT_BLUEPRINT_MAP: Record<number, BlueprintDefinition> = {
   1: {
-    elemen: 'Bilangan',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat menyelesaikan masalah operasi hitung bilangan bulat negatif dan positif dalam kehidupan sehari-hari.',
+      'Menjelaskan berbagai bentuk energi dan perubahan energi di sekitar kita.',
     indikatorSoal:
-      'Disajikan narasi perubahan suhu es yang dipanaskan secara berkala, peserta didik dapat menentukan suhu akhir es setelah waktu pemanasan tertentu.',
+      'Mengidentifikasi sumber energi matahari dan bentuk energi yang dihasilkannya (energi panas).',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   2: {
-    elemen: 'Bilangan',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat menyelesaikan masalah penalaran yang melibatkan operasi hitung campuran pecahan dan bilangan cacah.',
+      'Menjelaskan berbagai bentuk energi dan perubahan energi di sekitar kita.',
     indikatorSoal:
-      'Disajikan cerita kontekstual panen beras (kuintal) yang dijual dan dibagi rata ke beberapa tetangga, peserta didik dapat menghitung berat beras yang diterima tiap orang dalam satuan kilogram.',
-    levelKognitif: 'L2',
+      'Mengidentifikasi perubahan bentuk energi yang terjadi pada kipas angin (listrik menjadi gerak).',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   3: {
-    elemen: 'Bilangan',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat mengaplikasikan konsep Faktor Persekutuan Terbesar (FPB) untuk menyelesaikan permasalahan pembagian barang secara merata.',
+      'Menjelaskan proses perubahan energi pada peristiwa dan peralatan sehari-hari.',
     indikatorSoal:
-      'Disajikan data tiga jenis perlengkapan belajar yang akan dibagikan sama banyak kepada siswa berprestasi, peserta didik dapat menentukan jumlah siswa terbanyak penerima dan jumlah pensil yang didapat masing-masing siswa.',
+      'Disajikan gambar beberapa peralatan rumah tangga, peserta didik dapat menentukan benda yang mengubah energi listrik menjadi energi panas.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   4: {
-    elemen: 'Bilangan',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat menerapkan konsep Kelipatan Persekutuan Terkecil (KPK) dalam menentukan jadwal atau waktu kejadian bersamaan.',
+      'Menjelaskan proses fotosintesis dan perannya bagi kehidupan di bumi.',
     indikatorSoal:
-      'Disajikan interval waktu berbunyinya tiga lonceng pos kamling pada pukul tertentu, peserta didik dapat menentukan waktu saat ketiga lonceng berbunyi bersamaan kembali untuk kedua kalinya.',
+      'Menentukan bagian tumbuhan tempat berlangsungnya proses fotosintesis (daun).',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   5: {
-    elemen: 'Aljabar',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat memahami konsep rasio, perbandingan, dan skala pada peta atau denah.',
+      'Menjelaskan proses fotosintesis dan sumber energi utama bagi kehidupan di bumi.',
     indikatorSoal:
-      'Disajikan jarak dua kota pada peta dan skala tertentu, peserta didik dapat menghitung jarak sebenarnya antara kedua kota tersebut dalam satuan kilometer.',
+      'Menyebutkan matahari sebagai sumber energi utama di bumi.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   6: {
-    elemen: 'Aljabar',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat menyelesaikan masalah proporsi dan perbandingan senilai yang berkaitan dengan selisih dan jumlah nilai.',
+      'Menjelaskan alasan manusia mengubah bentuk energi dalam kehidupan sehari-hari.',
     indikatorSoal:
-      'Disajikan perbandingan umur dua orang dan selisih umur mereka, peserta didik dapat menghitung jumlah umur kedua orang tersebut seluruhnya.',
-    levelKognitif: 'L2',
+      'Menjelaskan tujuan manusia mengubah bentuk energi untuk mempermudah pekerjaan.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   7: {
-    elemen: 'Aljabar',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis permasalahan gerak lurus beraturan (kecepatan rata-rata, jarak, dan waktu) untuk kasus berpapasan.',
+      'Mengaitkan perubahan bentuk energi dengan teknologi ramah lingkungan.',
     indikatorSoal:
-      'Disajikan jarak dua kota, waktu keberangkatan yang sama, dan kecepatan dua kendaraan yang berpapasan, peserta didik dapat menganalisis dan menentukan pukul berapa kedua kendaraan saling berpapasan.',
+      'Mengidentifikasi panel surya sebagai alat yang mengubah energi cahaya menjadi energi listrik.',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
   8: {
-    elemen: 'Pengukuran',
+    elemen: 'Bab 2: Gaya di Sekitar Kita',
     tujuanPembelajaran:
-      'Peserta didik dapat menyelesaikan masalah yang melibatkan hubungan antara volume bangun ruang, debit aliran zat cair, dan waktu pengisian.',
+      'Menjelaskan pengertian gaya dan pengaruhnya terhadap benda.',
     indikatorSoal:
-      'Disajikan ukuran bak penampungan air berbentuk balok dan debit kran air pengisi, peserta didik dapat menghitung waktu yang dibutuhkan untuk mengisi bak hingga penuh.',
-    levelKognitif: 'L2',
+      'Mendefinisikan pengertian gaya sebagai tarikan atau dorongan.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   9: {
-    elemen: 'Geometri',
+    elemen: 'Bab 2: Gaya di Sekitar Kita',
     tujuanPembelajaran:
-      'Peserta didik dapat menghitung keliling lingkaran dan mengaplikasikannya dalam pemecahan masalah lingkungan sekitar.',
+      'Menjelaskan pengertian gaya dan mengidentifikasi berbagai jenis gaya di sekitar kita.',
     indikatorSoal:
-      'Disajikan diameter sebuah taman berbentuk lingkaran yang akan dipasangi lampu penerangan dengan jarak tertentu, peserta didik dapat menentukan jumlah lampu yang dibutuhkan.',
+      'Disajikan gambar anak yang menarik karet ketapel, peserta didik dapat mengidentifikasi gaya pegas.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   10: {
-    elemen: 'Geometri',
+    elemen: 'Bab 2: Gaya di Sekitar Kita',
     tujuanPembelajaran:
-      'Peserta didik dapat menghitung luas gabungan bangun datar (persegi panjang dan lingkaran).',
+      'Menyelidiki gaya gesek melalui peristiwa dan percobaan sederhana.',
     indikatorSoal:
-      'Disajikan gambar bangun datar gabungan antara persegi panjang dan setengah lingkaran berimpit, peserta didik dapat menghitung luas gabungan bangun tersebut.',
-    levelKognitif: 'L2',
-    bobotSkor: 1,
-  },
-  11: {
-    elemen: 'Pengukuran',
-    tujuanPembelajaran:
-      'Peserta didik dapat menganalisis dan menghitung volume bangun ruang tabung serta konversi volume ke satuan liter.',
-    indikatorSoal:
-      'Disajikan dimensi drum penampung minyak berbentuk tabung yang telah terisi sebagian (pecahan), peserta didik dapat menganalisis sisa volume minyak yang dibutuhkan hingga penuh dalam satuan liter.',
-    levelKognitif: 'L3',
-    bobotSkor: 1,
-  },
-  12: {
-    elemen: 'Geometri',
-    tujuanPembelajaran:
-      'Peserta didik dapat menghitung luas permukaan bangun ruang kubus dalam konteks pemecahan masalah sehari-hari.',
-    indikatorSoal:
-      'Disajikan ukuran rusuk sebuah kotak kado berbentuk kubus, peserta didik dapat menentukan luas minimal kertas kado yang dibutuhkan untuk menutup seluruh permukaannya.',
+      'Menjelaskan kondisi terjadinya gaya gesek saat dua permukaan benda saling bersentuhan.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
-  13: {
-    elemen: 'Analisis Data dan Peluang',
+  11: {
+    elemen: 'Bab 2: Gaya di Sekitar Kita',
     tujuanPembelajaran:
-      'Peserta didik dapat menentukan nilai rata-rata (mean) dari sekumpulan data tunggal.',
+      'Menyelidiki gaya magnet dan sifat benda magnetis serta nonmagnetis.',
     indikatorSoal:
-      'Disajikan sekumpulan data perolehan nilai ulangan harian siswa, peserta didik dapat menghitung nilai rata-rata (mean) dari data tersebut.',
+      'Mengidentifikasi benda yang dapat ditarik oleh magnet (besi).',
+    levelKognitif: 'L1',
+    bobotSkor: 1,
+  },
+  12: {
+    elemen: 'Bab 2: Gaya di Sekitar Kita',
+    tujuanPembelajaran:
+      'Menjelaskan cara kerja gaya magnet dalam kehidupan sehari-hari.',
+    indikatorSoal:
+      'Disajikan gambar dua magnet batang, peserta didik dapat mengidentifikasi gaya magnet.',
+    levelKognitif: 'L2',
+    bobotSkor: 1,
+  },
+  13: {
+    elemen: 'Bab 3: Di Sini Tempat Tinggalku!',
+    tujuanPembelajaran:
+      'Mengenal peta, fungsi peta, dan komponen simbol-simbolnya.',
+    indikatorSoal:
+      'Menjelaskan kegunaan peta untuk mengetahui letak suatu tempat.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   14: {
-    elemen: 'Analisis Data dan Peluang',
+    elemen: 'Bab 3: Di Sini Tempat Tinggalku!',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis data tunggal untuk menentukan nilai median (nilai tengah) dan modus.',
+      'Mengenal peta dan simbol-simbol kenampakan alam pada peta.',
     indikatorSoal:
-      'Disajikan data berat badan sejumlah siswa peserta cerdas cermat yang belum berurutan, peserta didik dapat menentukan nilai median dan modus secara tepat.',
-    levelKognitif: 'L2',
+      'Mengidentifikasi arti simbol gunung pada peta sebagai penunjuk daerah pegunungan.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   15: {
-    elemen: 'Aljabar',
+    elemen: 'Bab 3: Di Sini Tempat Tinggalku!',
     tujuanPembelajaran:
-      'Peserta didik dapat menyelesaikan masalah aritmatika sosial yang berkaitan dengan persentase diskon (potongan harga).',
+      'Menjelaskan ragam bentang alam di daerah sekitar beserta pemanfaatannya.',
     indikatorSoal:
-      'Disajikan harga barang sebelum diskon dan persentase potongan harga belanja pendidikan, peserta didik dapat menghitung jumlah uang yang harus dibayar oleh pembeli.',
+      'Menentukan pemanfaatan utama bentang alam dataran tinggi sebagai lahan perkebunan.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
   16: {
-    elemen: 'Analisis Data dan Peluang',
+    elemen: 'Bab 3: Di Sini Tempat Tinggalku!',
     tujuanPembelajaran:
-      'Peserta didik dapat menyajikan dan menafsirkan data dalam bentuk diagram lingkaran.',
+      'Menjelaskan pengaruh bentang alam terhadap kegiatan ekonomi masyarakat.',
     indikatorSoal:
-      'Disajikan diagram lingkaran persentase pilihan kegiatan ekstrakurikuler beserta jumlah total siswa, peserta didik dapat menghitung banyak siswa yang memilih ekstrakurikuler tertentu.',
+      'Mengidentifikasi daerah pantai sebagai lokasi utama kegiatan nelayan.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   17: {
-    elemen: 'Bilangan',
+    elemen: 'Bab 3: Di Sini Tempat Tinggalku!',
     tujuanPembelajaran:
-      'Peserta didik dapat menentukan akar pangkat tiga dari bilangan kubik yang berkaitan dengan volume kubus.',
+      'Menjelaskan letak geografis dan pembacaan arah mata angin pada kompas.',
     indikatorSoal:
-      'Disajikan volume bak penampungan air berbentuk kubus, peserta didik dapat menentukan panjang rusuk bagian dalam bak tersebut.',
+      'Disajikan gambar kompas, peserta didik dapat menentukan huruf penunjuk arah utara (N).',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   18: {
-    elemen: 'Pengukuran',
+    elemen: 'Bab 4: Iklim dan Perubahannya',
     tujuanPembelajaran:
-      'Peserta didik dapat mengonversi satuan kecepatan dari km/menit ke meter per detik (m/s).',
+      'Menjelaskan perbedaan antara musim dan iklim di Indonesia.',
     indikatorSoal:
-      'Disajikan jarak tempuh dan waktu seorang pelari maraton cilik, peserta didik dapat menghitung dan mengonversi kecepatan rata-rata ke satuan meter/detik.',
-    levelKognitif: 'L2',
+      'Mengidentifikasi dua musim utama di Indonesia (musim hujan dan kemarau).',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   19: {
-    elemen: 'Geometri',
+    elemen: 'Bab 4: Iklim dan Perubahannya',
     tujuanPembelajaran:
-      'Peserta didik dapat mengidentifikasi dan membedakan sifat-sifat bangun datar layang-layang melalui pilihan berganda kompleks.',
+      'Menjelaskan penyebab terjadinya efek rumah kaca dan dampaknya.',
     indikatorSoal:
-      'Disajikan tiga deskripsi sifat geometris bangun datar layang-layang, peserta didik dapat memilih semua pernyataan yang benar (lebih dari satu jawaban benar).',
-    levelKognitif: 'L2',
+      'Menentukan gas karbon dioksida sebagai penyebab utama meningkatnya efek rumah kaca.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   20: {
-    elemen: 'Geometri',
+    elemen: 'Bab 4: Iklim dan Perubahannya',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis luas, keliling, dan estimasi nilai ekonomis lahan kebun berbentuk bangun datar.',
+      'Menjelaskan perubahan iklim dan dampaknya terhadap kehidupan.',
     indikatorSoal:
-      'Disajikan ukuran kebun berbentuk persegi panjang dan harga jual per meter persegi, peserta didik dapat mengevaluasi dan memilih semua pernyataan yang bernilai benar.',
-    levelKognitif: 'L3',
+      'Menyebutkan contoh dampak perubahan iklim berupa cuaca yang tidak menentu.',
+    levelKognitif: 'L1',
     bobotSkor: 1,
   },
   21: {
-    elemen: 'Bilangan',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat menerapkan operasi hitung campuran bilangan desimal dan satuan berat dalam belanja sehari-hari.',
+      'Menjelaskan hubungan energi matahari dengan fotosintesis dan pemanfaatan energi listrik sehari-hari.',
     indikatorSoal:
-      'Disajikan data belanja kebutuhan pokok beras dan gula pasir, peserta didik dapat memverifikasi kebenaran hitungan berat tiap jenis barang dan total berat belanjaan.',
+      'Peserta didik dapat memilih beberapa pernyataan benar mengenai peran cahaya matahari dalam fotosintesis, perubahan energi pada setrika, dan fungsi listrik.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   22: {
-    elemen: 'Aljabar',
+    elemen: 'Bab 2: Gaya di Sekitar Kita',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis konsep aritmatika sosial mengenai bruto, neto, tara, modal, harga jual, dan keuntungan.',
+      'Menjelaskan macam-macam gaya, pengaruh gaya gesek terhadap gerak benda, dan sifat magnet.',
     indikatorSoal:
-      'Disajikan narasi pembelian buah dalam keranjang berkategori bruto dan tara, peserta didik dapat menentukan nilai kebenaran (Benar/Salah) pada 3 pernyataan terkait neto, modal, dan laba.',
-    levelKognitif: 'L3',
+      'Peserta didik dapat mengidentifikasi beberapa pernyataan benar mengenai perlambatan benda akibat gaya gesek, tarikan magnet terhadap besi, dan macam-macam gaya.',
+    levelKognitif: 'L2',
     bobotSkor: 1,
   },
   23: {
-    elemen: 'Analisis Data dan Peluang',
+    elemen: 'Bab 3: Di Sini Tempat Tinggalku!',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis tabel distribusi frekuensi data tunggal dan menghubungkannya dengan kriteria ketercapaian (KKTP).',
+      'Menguraikan letak geografis Indonesia (selat dan pantai) serta upaya mengurangi dampak efek rumah kaca.',
     indikatorSoal:
-      'Disajikan data frekuensi nilai ulangan dan batas KKTP sekolah, peserta didik dapat menentukan nilai kebenaran (Benar/Salah) pada 3 pernyataan terkait modus, jumlah siswa tuntas, dan persentase remedial.',
+      'Peserta didik dapat memilih pernyataan benar terkait contoh selat di Indonesia, pengertian pantai, dan upaya penghijauan mengurangi efek rumah kaca.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   24: {
-    elemen: 'Pengukuran',
+    elemen: 'Bab 1: Mengubah Bentuk Energi',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis volume balok dan kapasitas penampungan air dalam satuan liter.',
+      'Menjelaskan faktor penting fotosintesis dan alasan manusia mengubah bentuk energi.',
     indikatorSoal:
-      'Disajikan dimensi bak penampungan air balok dan kondisi keterisian 3/4 kapasitas, peserta didik dapat menentukan kebenaran (Benar/Salah) untuk volume penuh, volume isi, dan volume air yang perlu ditambahkan.',
+      'Peserta didik dapat mengevaluasi kebenaran (Benar/Salah) pernyataan tentang faktor fotosintesis (air, CO₂, cahaya matahari), manfaat listrik, dan fungsi panel surya.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   25: {
-    elemen: 'Geometri',
+    elemen: 'Bab 2: Gaya di Sekitar Kita',
     tujuanPembelajaran:
-      'Peserta didik dapat menerapkan rumus keliling dan luas lingkaran pada objek kontekstual meja hias bundar.',
+      'Menjelaskan pengaruh gaya gravitasi dan menganalisis manfaat serta pengaruh gaya gesek.',
     indikatorSoal:
-      'Disajikan diameter meja bundar, peserta didik dapat mengevaluasi kebenaran (Benar/Salah) untuk panjang jari-jari, panjang renda hias keliling, dan luas permukaan kaca penutup.',
+      'Disajikan gambar buah jatuh dari pohon, peserta didik dapat menentukan kebenaran (Benar/Salah) terkait gaya gravitasi, perlambatan oleh gaya gesek, dan manfaat gaya gesek.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
   26: {
-    elemen: 'Aljabar',
+    elemen: 'Bab 2: Gaya di Sekitar Kita',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis skala denah untuk menentukan ukuran panjang, lebar, dan luas sebenarnya.',
+      'Menyelidiki benda magnetis dan contoh pemanfaatan gaya magnet dalam alat elektronik.',
     indikatorSoal:
-      'Disajikan denah lapangan upacara sekolah dengan skala 1 : 400, peserta didik dapat menilai kebenaran (Benar/Salah) dari pernyataan panjang sebenarnya, lebar sebenarnya, dan luas sebenarnya.',
-    levelKognitif: 'L2',
-    bobotSkor: 1,
-  },
-  27: {
-    elemen: 'Pengukuran',
-    tujuanPembelajaran:
-      'Peserta didik dapat menganalisis permasalahan jarak, waktu tempuh total, waktu istirahat, dan kecepatan gerak murni bus pariwisata.',
-    indikatorSoal:
-      'Disajikan jadwal keberangkatan bus karya wisata, waktu tiba, jarak tempuh, dan durasi istirahat, peserta didik dapat memverifikasi nilai kebenaran (Benar/Salah) pada total waktu, waktu gerak murni, dan kecepatan rata-rata saat melaju.',
-    levelKognitif: 'L3',
-    bobotSkor: 1,
-  },
-  28: {
-    elemen: 'Bilangan',
-    tujuanPembelajaran:
-      'Peserta didik dapat menyelesaikan operasi persentase dan pecahan terhadap kuantitas barang persediaan awal.',
-    indikatorSoal:
-      'Disajikan persediaan awal buku tulis di koperasi dan data penjualan hari Senin (persen) dan Selasa (pecahan), peserta didik dapat menentukan kebenaran (Benar/Salah) dari 3 pernyataan penjualan dan sisa stok.',
+      'Peserta didik dapat menentukan kebenaran (Benar/Salah) mengenai benda yang ditarik magnet, benda nonmagnetis, dan penggunaan magnet pada alat elektronik serta kompas.',
     levelKognitif: 'L1',
     bobotSkor: 1,
   },
-  29: {
-    elemen: 'Bilangan',
+  27: {
+    elemen: 'Bab 3: Di Sini Tempat Tinggalku!',
     tujuanPembelajaran:
-      'Peserta didik dapat mengaplikasikan FPB dalam menentukan paket hadiah dan rincian isi barang per regu penerima.',
+      'Menyebutkan fungsi simbol dalam peta dan mengenal perbatasan daratan dan lautan.',
     indikatorSoal:
-      'Disajikan jumlah tiga perlengkapan hadiah lomba kebersihan kelas, peserta didik dapat mengevaluasi kebenaran (Benar/Salah) nilai FPB, banyak regu terbanyak penerima, dan komposisi isi barang per regu.',
+      'Disajikan gambar simbol segitiga pada peta, peserta didik dapat menentukan kebenaran (Benar/Salah) arti simbol gunung, istilah pantai, dan fungsi simbol peta.',
+    levelKognitif: 'L1',
+    bobotSkor: 1,
+  },
+  28: {
+    elemen: 'Bab 3: Di Sini Tempat Tinggalku!',
+    tujuanPembelajaran:
+      'Menguraikan hubungan letak geografis dan bentang alam dengan kondisi alam serta kegiatan penduduk.',
+    indikatorSoal:
+      'Peserta didik dapat mengevaluasi kebenaran (Benar/Salah) terkait pekerjaan nelayan di pantai, pemanfaatan dataran tinggi, dan contoh selat di Indonesia.',
     levelKognitif: 'L2',
     bobotSkor: 1,
   },
-  30: {
-    elemen: 'Geometri',
+  29: {
+    elemen: 'Bab 4: Iklim dan Perubahannya',
     tujuanPembelajaran:
-      'Peserta didik dapat menganalisis koordinat Kartesius 4 titik untuk mengidentifikasi bentuk bangun datar, keliling, dan luas.',
+      'Menjelaskan perbedaan iklim tropis Indonesia dengan daerah beriklim lainnya.',
     indikatorSoal:
-      'Disajikan 4 titik koordinat bidang Kartesius yang saling dihubungkan, peserta didik dapat menganalisis dan menentukan kebenaran (Benar/Salah) dari jenis bangun datar yang terbentuk, keliling, dan luasnya.',
+      'Peserta didik dapat menentukan kebenaran (Benar/Salah) mengenai penyebab Indonesia beriklim tropis, jumlah musim di Indonesia, dan musim di negara subtropis.',
+    levelKognitif: 'L1',
+    bobotSkor: 1,
+  },
+  30: {
+    elemen: 'Bab 4: Iklim dan Perubahannya',
+    tujuanPembelajaran:
+      'Menjelaskan keterkaitan gas karbon, perubahan iklim, aktivitas manusia, dan upaya mengurangi efek rumah kaca.',
+    indikatorSoal:
+      'Peserta didik dapat menganalisis kebenaran (Benar/Salah) dampak gas karbon dioksida terhadap efek rumah kaca, pengaruh perubahan iklim bagi petani, dan upaya penanggulangannya.',
     levelKognitif: 'L3',
     bobotSkor: 1,
   },
@@ -309,11 +309,11 @@ export function getBentukSoalLabel(type: string): string {
 export function getCognitiveLevelLabel(level: CognitiveLevel): string {
   switch (level) {
     case 'L1':
-      return 'L1 (Pemahaman / Mengingat)';
+      return 'L1 (Pemahaman / C1-C2)';
     case 'L2':
-      return 'L2 (Aplikasi / Penerapan)';
+      return 'L2 (Aplikasi / C3)';
     case 'L3':
-      return 'L3 (Penalaran / Analisis HOTS)';
+      return 'L3 (Penalaran / C4 HOTS)';
     default:
       return 'L2 (Aplikasi)';
   }
@@ -349,7 +349,6 @@ export function formatCorrectAnswer(q: Question): string {
 export function getQuestionBlueprint(q: Question, index: number): QuestionBlueprint {
   const def = DEFAULT_BLUEPRINT_MAP[q.id];
 
-  // Gunakan data dari definisi atau field internal question, atau inferensi logis
   const elemen =
     q.elemen ||
     (def ? def.elemen : inferElemenFromTopic(q.topic));
@@ -362,13 +361,13 @@ export function getQuestionBlueprint(q: Question, index: number): QuestionBluepr
     q.tujuanPembelajaran ||
     (def
       ? def.tujuanPembelajaran
-      : `Peserta didik mampu menerapkan konsep materi ${q.topic} dalam menyelesaikan permasalahan matematika.`);
+      : `Peserta didik mampu memahami dan menerapkan konsep materi ${q.topic} pada mata pelajaran IPAS.`);
 
   const indikatorSoal =
     q.indikatorSoal ||
     (def
       ? def.indikatorSoal
-      : `Disajikan stimulus masalah tentang ${q.topic}, peserta didik dapat menentukan jawaban yang tepat.`);
+      : `Disajikan stimulus permasalahan tentang ${q.topic}, peserta didik dapat menentukan jawaban yang tepat.`);
 
   const bobotSkor = q.bobot || (def ? def.bobotSkor : 1);
 
@@ -390,22 +389,19 @@ export function getQuestionBlueprint(q: Question, index: number): QuestionBluepr
 
 function inferElemenFromTopic(topic: string): string {
   const t = topic.toLowerCase();
-  if (t.includes('bilangan') || t.includes('pecahan') || t.includes('fpb') || t.includes('kpk') || t.includes('pangkat')) {
-    return 'Bilangan';
+  if (t.includes('bab 1') || t.includes('energi') || t.includes('fotosintesis') || t.includes('listrik') || t.includes('surya')) {
+    return 'Bab 1: Mengubah Bentuk Energi';
   }
-  if (t.includes('lingkaran') || t.includes('bangun datar') || t.includes('kubus') || t.includes('geometri') || t.includes('layang')) {
-    return 'Geometri';
+  if (t.includes('bab 2') || t.includes('gaya') || t.includes('magnet') || t.includes('gesek') || t.includes('pegas') || t.includes('gravitasi')) {
+    return 'Bab 2: Gaya di Sekitar Kita';
   }
-  if (t.includes('debit') || t.includes('volume') || t.includes('kecepatan') || t.includes('jarak')) {
-    return 'Pengukuran';
+  if (t.includes('bab 3') || t.includes('peta') || t.includes('kompas') || t.includes('bentang') || t.includes('pantai') || t.includes('selat') || t.includes('geografis')) {
+    return 'Bab 3: Di Sini Tempat Tinggalku!';
   }
-  if (t.includes('skala') || t.includes('perbandingan') || t.includes('diskon') || t.includes('bruto') || t.includes('aritmatika')) {
-    return 'Aljabar';
+  if (t.includes('bab 4') || t.includes('iklim') || t.includes('musim') || t.includes('rumah kaca') || t.includes('cuaca')) {
+    return 'Bab 4: Iklim dan Perubahannya';
   }
-  if (t.includes('statistika') || t.includes('diagram') || t.includes('mean') || t.includes('modus') || t.includes('median')) {
-    return 'Analisis Data dan Peluang';
-  }
-  return 'Bilangan';
+  return 'Bab 1: Mengubah Bentuk Energi';
 }
 
 function inferLevelFromDifficulty(diff: Difficulty): CognitiveLevel {
@@ -421,21 +417,14 @@ export function getBlueprintStatistics(questions: Question[]) {
   const total = questions.length;
   const blueprints = questions.map((q, idx) => getQuestionBlueprint(q, idx));
 
-  // Distribusi Elemen
   const elemenCountMap: Record<string, number> = {};
-  // Distribusi Level Kognitif
   const levelCountMap: Record<CognitiveLevel, number> = { L1: 0, L2: 0, L3: 0 };
-  // Distribusi Tingkat Kesukaran
   const diffCountMap: Record<Difficulty, number> = { Mudah: 0, Sedang: 0, Sukar: 0 };
-  // Distribusi Bentuk Soal
   const typeCountMap: Record<string, number> = { pg: 0, pgk: 0, pgk_kategori: 0 };
 
   blueprints.forEach((bp, idx) => {
-    // Elemen
     elemenCountMap[bp.elemen] = (elemenCountMap[bp.elemen] || 0) + 1;
-    // Level
     levelCountMap[bp.levelKognitif] = (levelCountMap[bp.levelKognitif] || 0) + 1;
-    // Diff
     const q = questions[idx];
     if (q) {
       diffCountMap[q.difficulty] = (diffCountMap[q.difficulty] || 0) + 1;
@@ -468,8 +457,8 @@ export function getBlueprintStatistics(questions: Question[]) {
     },
     {
       level: 'L3' as const,
-      label: 'L3 (Penalaran / C4-C6 HOTS)',
-      desc: 'Menganalisis & memecahkan masalah kompleks',
+      label: 'L3 (Penalaran / C4 HOTS)',
+      desc: 'Menganalisis & mengaitkan konsep',
       count: levelCountMap.L3,
       percentage: total > 0 ? Math.round((levelCountMap.L3 / total) * 100) : 0,
       color: 'amber',

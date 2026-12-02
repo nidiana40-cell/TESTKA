@@ -30,16 +30,16 @@ export interface StatementItem {
 
 export type CognitiveLevel = 'L1' | 'L2' | 'L3';
 export type KurikulumElemen =
-  | 'Bilangan'
-  | 'Aljabar'
-  | 'Pengukuran'
-  | 'Geometri'
-  | 'Analisis Data dan Peluang';
+  | 'Bab 1: Mengubah Bentuk Energi'
+  | 'Bab 2: Gaya di Sekitar Kita'
+  | 'Bab 3: Di Sini Tempat Tinggalku!'
+  | 'Bab 4: Iklim dan Perubahannya';
 
 export interface Question {
   id: number;
   type: QuestionType;
   text: string;
+  illustrationId?: string; // ID ilustrasi visual soal (ketapel, magnet, kompas, gravitasi, simbol_gunung, alat_energi)
   options?: OptionItem[]; // Untuk 'pg' (4 opsi) dan 'pgk' (3 opsi)
   statements?: StatementItem[]; // Untuk 'pgk_kategori' (3 pernyataan)
   correctAnswer?: string | string[]; // string untuk 'pg' (e.g. 'B'), array untuk 'pgk' (e.g. ['A', 'C'])

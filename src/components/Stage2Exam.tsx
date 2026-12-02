@@ -12,6 +12,7 @@ import {
 } from '../types';
 import { gasService } from '../services/gasService';
 import { downloadExamQuestionsPDF } from '../utils/pdfGenerator';
+import { QuestionIllustration } from './QuestionIllustration';
 import {
   enterFullscreen,
   exitFullscreen,
@@ -931,9 +932,12 @@ export const Stage2Exam: React.FC<Stage2ExamProps> = ({
               </div>
 
               {/* Teks Soal */}
-              <div className="text-sm sm:text-base text-slate-900 leading-relaxed font-medium whitespace-pre-line mb-6">
+              <div className="text-sm sm:text-base text-slate-900 leading-relaxed font-medium whitespace-pre-line mb-4">
                 {currentQ.text}
               </div>
+
+              {/* Ilustrasi Visual Soal (Jika ada) */}
+              <QuestionIllustration illustrationId={currentQ.illustrationId} />
 
               {/* Tampilan Opsi Jawaban: Pilihan Ganda (PG) */}
               {currentQ.type === 'pg' && (

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { CONFIG } from '../config';
-import { StudentIdentity } from '../types';
+import { StudentIdentity, Question } from '../types';
 import {
   User,
   Hash,
@@ -25,6 +25,7 @@ interface Stage1IdentityProps {
   onStartExam: (identity: StudentIdentity) => void;
   initialIdentity?: StudentIdentity;
   strictSecurityMode?: boolean;
+  questions?: Question[];
 }
 
 const BULAN_LIST = [
@@ -46,7 +47,13 @@ export const Stage1Identity: React.FC<Stage1IdentityProps> = ({
   onStartExam,
   initialIdentity,
   strictSecurityMode = true,
+  questions = [],
 }) => {
+  const pgCount = questions.length > 0 ? questions.filter((q) => q.type === 'pg').length : 20;
+  const pgkCount = questions.length > 0 ? questions.filter((q) => q.type === 'pgk').length : 3;
+  const pgkKatCount =
+    questions.length > 0 ? questions.filter((q) => q.type === 'pgk_kategori').length : 7;
+  const totalCount = questions.length > 0 ? questions.length : 30;
   const [nama, setNama] = useState(initialIdentity?.nama || '');
   const [noAbsen, setNoAbsen] = useState(initialIdentity?.noAbsen || '');
   const [hari, setHari] = useState(initialIdentity?.tglLahir?.hari || '');
@@ -91,16 +98,16 @@ export const Stage1Identity: React.FC<Stage1IdentityProps> = ({
 
   // Generate opsi hari (1 - 31)
   const days = Array.from({ length: 31 }, (_, i) => String(i + 1));
-  // Generate opsi tahun (2010 - 2016 untuk siswa kelas 6 SD)
+  // Generate opsi tahun untuk siswa SD
   const currentYear = new Date().getFullYear();
-  const years = Array.from({ length: 10 }, (_, i) => String(currentYear - 16 + i));
+  const years = Array.from({ length: 12 }, (_, i) => String(currentYear - 16 + i));
 
   return (
     <div className="max-w-4xl mx-auto py-8 px-4 sm:px-6">
       {/* Header Pengumuman Tes */}
       <div className="text-center mb-8">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-          Tes Sumatif Matematika Kelas {CONFIG.KELAS}
+          Asesmen Sumatif {CONFIG.MATA_PELAJARAN} Kelas {CONFIG.KELAS}
         </h2>
         <p className="mt-2 text-sm text-slate-600 max-w-xl mx-auto">
           Materi Pokok: <span className="font-semibold text-slate-800">{CONFIG.MATERI}</span>.
@@ -273,19 +280,19 @@ export const Stage1Identity: React.FC<Stage1IdentityProps> = ({
             <div className="space-y-2 text-xs">
               <div className="flex items-center justify-between bg-slate-800/80 p-2.5 rounded-lg border border-slate-700">
                 <span>1. Pilihan Ganda (PG)</span>
-                <span className="font-bold text-blue-300">18 Butir</span>
+                <span className="font-bold text-blue-300">{pgCount} Butir</span>
               </div>
               <div className="flex items-center justify-between bg-slate-800/80 p-2.5 rounded-lg border border-slate-700">
                 <span>2. Pilihan Ganda Kompleks (PGK)</span>
-                <span className="font-bold text-emerald-300">3 Butir</span>
+                <span className="font-bold text-emerald-300">{pgkCount} Butir</span>
               </div>
               <div className="flex items-center justify-between bg-slate-800/80 p-2.5 rounded-lg border border-slate-700">
                 <span>3. PGK Kategori (Benar / Salah)</span>
-                <span className="font-bold text-amber-300">9 Butir</span>
+                <span className="font-bold text-amber-300">{pgkKatCount} Butir</span>
               </div>
               <div className="flex items-center justify-between pt-2 border-t border-slate-800 text-slate-300">
                 <span>Total Butir Soal:</span>
-                <span className="font-extrabold text-white text-sm">30 Soal</span>
+                <span className="font-extrabold text-white text-sm">{totalCount} Soal</span>
               </div>
             </div>
 
@@ -296,7 +303,7 @@ export const Stage1Identity: React.FC<Stage1IdentityProps> = ({
               </p>
               <p className="flex items-start gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-blue-400 shrink-0 mt-0.5" />
-                <span>Seluruh 30 soal wajib dijawab sebelum jawaban dapat dikirimkan ke server.</span>
+                <span>Seluruh {totalCount} soal wajib dijawab sebelum jawaban dapat dikirimkan ke server.</span>
               </p>
             </div>
           </div>
